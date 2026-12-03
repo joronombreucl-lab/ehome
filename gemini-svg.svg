@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 54" width="260" height="54" role="img" aria-label="EHome Improvement Center">
+  <rect x="2" y="3" width="48" height="48" rx="12" fill="#F26522" />
+  <path d="M12 27 L26 14 L40 27" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 25 V38 H35 V25" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="23" y="30" width="6" height="8" rx="1" fill="#FFFFFF" />
+  <text x="62" y="28" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#1A1D21">
+    <tspan fill="#F26522">E</tspan>Home
+  </text>
+  <text x="63" y="43" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#6B7280">
+    IMPROVEMENT CENTER
+  </text>
+</svg>

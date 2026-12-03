@@ -1,0 +1,55 @@
+ehome/
+├── index.php
+├── products.php
+├── product-details.php
+├── category.php
+├── search.php
+├── about.php
+├── contact.php
+├── api/
+│   └── search-suggestions.php
+├── admin/
+│   ├── index.php
+│   ├── logout.php
+│   ├── dashboard.php
+│   ├── products.php
+│   ├── categories.php
+│   ├── inquiries.php
+│   └── settings.php
+├── includes/
+│   ├── config.php
+│   ├── database.php
+│   ├── functions.php
+│   ├── auth.php
+│   ├── header.php
+│   ├── navbar.php
+│   ├── footer.php
+│   ├── product-card.php
+│   └── admin-layout.php
+├── actions/
+│   ├── contact.php
+│   ├── product.php
+│   ├── category.php
+│   ├── inquiry.php
+│   └── settings.php
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── responsive.css
+│   │   └── admin.css
+│   ├── js/
+│   │   ├── main.js
+│   │   └── admin.js
+│   └── images/
+│       └── logo.svg
+├── uploads/
+│   ├── products/
+│   │   ├── .htaccess
+│   │   └── index.php
+│   └── banners/
+│       ├── .htaccess
+│       └── index.php
+├── database/
+│   └── ehome.sql
+├── .htaccess
+└── README.md
